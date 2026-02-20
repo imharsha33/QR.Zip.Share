@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+*.sqlite
+*.db
+*.db-wal
+*.db-shm
+uploads/
+zips/
+qr_codes/
+qr.png
+*.save
